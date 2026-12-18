@@ -1,26 +1,500 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light dark;
+
+  /* Raw light/dark token pairs (15 semantic tokens) */
+  --bg-light: #f8f7f4;
+  --bg-dark: #111113;
+
+  --surface-muted-light: #f1efea;
+  --surface-muted-dark: #18181b;
+
+  --surface-light: #ffffff;
+  --surface-dark: #1e1e22;
+
+  --border-light: #e4e1da;
+  --border-dark: #2a2a2f;
+
+  --border-strong-light: #cdc9c0;
+  --border-strong-dark: #3d3d44;
+
+  --text-primary-light: #17171a;
+  --text-primary-dark: #f2f1ee;
+
+  --text-body-light: #46444c;
+  --text-body-dark: #c8c6ce;
+
+  --text-muted-light: #6c6a73;
+  --text-muted-dark: #9c9aa4;
+
+  --accent-light: #3346d3;
+  --accent-dark: #8e9cff;
+
+  --accent-soft-light: #e6e9fb;
+  --accent-soft-dark: #22264a;
+
+  --text-on-primary-light: #ffffff;
+  --text-on-primary-dark: #111113;
+
+  --surface-fixed-dark-light: #141416;
+  --surface-fixed-dark-dark: #0b0b0d;
+
+  --text-on-image-light: #ffffff;
+  --text-on-image-dark: #ffffff;
+
+  --glass-light: #ffffff9e;
+  --glass-dark: #ffffff38;
+
+  --success-light: #1f8a5b;
+  --success-dark: #5cd39a;
+
+  /* Fallback defaults (light) */
+  --color-bg: var(--bg-light);
+  --color-surface-muted: var(--surface-muted-light);
+  --color-surface: var(--surface-light);
+  --color-border: var(--border-light);
+  --color-border-strong: var(--border-strong-light);
+  --color-text-primary: var(--text-primary-light);
+  --color-text-body: var(--text-body-light);
+  --color-text-muted: var(--text-muted-light);
+  --color-accent: var(--accent-light);
+  --color-accent-soft: var(--accent-soft-light);
+  --color-text-on-primary: var(--text-on-primary-light);
+  --color-surface-dark: var(--surface-fixed-dark-light);
+  --color-text-on-image: var(--text-on-image-light);
+  --color-glass: var(--glass-light);
+  --color-success: var(--success-light);
+
+  @media (prefers-color-scheme: dark) {
+    --color-bg: var(--bg-dark);
+    --color-surface-muted: var(--surface-muted-dark);
+    --color-surface: var(--surface-dark);
+    --color-border: var(--border-dark);
+    --color-border-strong: var(--border-strong-dark);
+    --color-text-primary: var(--text-primary-dark);
+    --color-text-body: var(--text-body-dark);
+    --color-text-muted: var(--text-muted-dark);
+    --color-accent: var(--accent-dark);
+    --color-accent-soft: var(--accent-soft-dark);
+    --color-text-on-primary: var(--text-on-primary-dark);
+    --color-surface-dark: var(--surface-fixed-dark-dark);
+    --color-text-on-image: var(--text-on-image-dark);
+    --color-glass: var(--glass-dark);
+    --color-success: var(--success-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --color-bg: light-dark(var(--bg-light), var(--bg-dark));
+    --color-surface-muted: light-dark(var(--surface-muted-light), var(--surface-muted-dark));
+    --color-surface: light-dark(var(--surface-light), var(--surface-dark));
+    --color-border: light-dark(var(--border-light), var(--border-dark));
+    --color-border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+    --color-text-primary: light-dark(var(--text-primary-light), var(--text-primary-dark));
+    --color-text-body: light-dark(var(--text-body-light), var(--text-body-dark));
+    --color-text-muted: light-dark(var(--text-muted-light), var(--text-muted-dark));
+    --color-accent: light-dark(var(--accent-light), var(--accent-dark));
+    --color-accent-soft: light-dark(var(--accent-soft-light), var(--accent-soft-dark));
+    --color-text-on-primary: light-dark(var(--text-on-primary-light), var(--text-on-primary-dark));
+    --color-surface-dark: light-dark(var(--surface-fixed-dark-light), var(--surface-fixed-dark-dark));
+    --color-text-on-image: light-dark(var(--text-on-image-light), var(--text-on-image-dark));
+    --color-glass: light-dark(var(--glass-light), var(--glass-dark));
+    --color-success: light-dark(var(--success-light), var(--success-dark));
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  --font-satoshi: "Satoshi", var(--font-sans-fallback), ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  accent-color: var(--color-accent);
+  scrollbar-color: var(--color-border-strong) transparent;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--color-bg);
+  --color-surface-muted: var(--color-surface-muted);
+  --color-surface: var(--color-surface);
+  --color-border: var(--color-border);
+  --color-border-strong: var(--color-border-strong);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-body: var(--color-text-body);
+  --color-text-muted: var(--color-text-muted);
+  --color-accent: var(--color-accent);
+  --color-accent-soft: var(--color-accent-soft);
+  --color-on-primary: var(--color-text-on-primary);
+  --color-surface-dark: var(--color-surface-dark);
+  --color-on-image: var(--color-text-on-image);
+  --color-glass: var(--color-glass);
+  --color-success: var(--color-success);
+
+  --font-serif: var(--font-serif), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-satoshi);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background-color: var(--color-bg);
+  color: var(--color-text-body);
+  font-family: var(--font-satoshi);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text-body);
+  font-family: var(--font-satoshi);
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: var(--color-accent-soft);
+  color: var(--color-text-primary);
+}
+
+/* 17 Typography Presets */
+.text-display {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.65rem, 5.2vw, 4.5rem); /* 42px -> 72px */
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  color: var(--color-text-primary);
+}
+
+.text-h1 {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.5rem, 4.8vw, 4.25rem); /* 40px -> 68px */
+  line-height: 1.04;
+  letter-spacing: -0.032em;
+  color: var(--color-text-primary);
+}
+
+.text-h2 {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2rem, 3.6vw, 3.25rem); /* 32px -> 52px */
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  color: var(--color-text-primary);
+}
+
+.text-price {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.25rem, 3.6vw, 3.25rem); /* 52px */
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--color-text-primary);
+}
+
+.text-stat {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.125rem, 3.2vw, 2.875rem); /* 46px */
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--color-text-primary);
+}
+
+.text-h3-serif {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(1.75rem, 2.6vw, 2.375rem); /* 38px */
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--color-text-primary);
+}
+
+.text-quote {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(1.5rem, 2.4vw, 2.25rem); /* 36px */
+  line-height: 1.2;
+  letter-spacing: -0.022em;
+  color: var(--color-text-primary);
+}
+
+.text-large {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(1.375rem, 1.8vw, 1.625rem); /* 26px */
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+
+.text-h3 {
+  font-family: var(--font-satoshi);
+  font-weight: 500;
+  font-size: 1.25rem; /* 20px */
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--color-text-primary);
+}
+
+.text-lead {
+  font-family: var(--font-satoshi);
+  font-weight: 400;
+  font-size: clamp(1.0625rem, 1.3vw, 1.1875rem); /* 19px */
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+  color: var(--color-text-body);
+}
+
+.text-h4 {
+  font-family: var(--font-satoshi);
+  font-weight: 500;
+  font-size: 1.0625rem; /* 17px */
+  line-height: 1.4;
+  letter-spacing: -0.005em;
+  color: var(--color-text-primary);
+}
+
+.text-body {
+  font-family: var(--font-satoshi);
+  font-weight: 400;
+  font-size: 1rem; /* 16px */
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: var(--color-text-body);
+}
+
+.text-label {
+  font-family: var(--font-satoshi);
+  font-weight: 500;
+  font-size: 0.9375rem; /* 15px */
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: var(--color-text-primary);
+}
+
+.text-nav {
+  font-family: var(--font-satoshi);
+  font-weight: 500;
+  font-size: 0.9375rem; /* 15px */
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.text-small {
+  font-family: var(--font-satoshi);
+  font-weight: 400;
+  font-size: 0.9375rem; /* 15px */
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: var(--color-text-muted);
+}
+
+.text-caption {
+  font-family: var(--font-satoshi);
+  font-weight: 400;
+  font-size: 0.8125rem; /* 13px */
+  line-height: 1.4;
+  letter-spacing: 0.005em;
+  color: var(--color-text-muted);
+}
+
+/* Signature Fluted-Glass Optical Ribbing Overlay */
+.fluted-glass-ribs {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.24) 0px,
+    rgba(255, 255, 255, 0.04) 6px,
+    rgba(17, 17, 19, 0.07) 12px,
+    rgba(255, 255, 255, 0.22) 18px
+  );
+  mix-blend-mode: overlay;
+}
+
+.fluted-glass-ribs-diagonal {
+  background-image: repeating-linear-gradient(
+    104deg,
+    rgba(255, 255, 255, 0.26) 0px,
+    rgba(255, 255, 255, 0.05) 7px,
+    rgba(17, 17, 19, 0.09) 14px,
+    rgba(255, 255, 255, 0.24) 21px
+  );
+  mix-blend-mode: overlay;
+}
+
+/* Scroll-Driven Hero 3D Perspective Un-Tilt (Modern Web Guidance) */
+@keyframes hero-tilt-flatten {
+  from {
+    transform: perspective(1200px) rotateX(14deg) scale(0.94);
+  }
+  to {
+    transform: perspective(1200px) rotateX(0deg) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: scroll()) and (animation-range: entry)) {
+    .hero-scroll-tilt {
+      transform-origin: center center;
+      will-change: transform;
+      animation: hero-tilt-flatten linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0px 440px;
+    }
+  }
+}
+
+/* Native Details Accordion Animation (Modern Web Guidance) */
+details.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+details.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+details.faq-item::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+details.faq-item:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  details.faq-item::details-content {
+    transition: block-size 0.28s cubic-bezier(0.22, 1, 0.36, 1), content-visibility 0.28s allow-discrete;
+  }
+}
+
+/* Post-Interaction Form Validation (Modern Web Guidance) */
+.insiton-field {
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.insiton-field:is(:user-invalid, .user-invalid-fallback) {
+  border-color: #d93025;
+}
+
+.insiton-field:is(:user-invalid, .user-invalid-fallback) + .insiton-error-msg {
+  display: flex;
+}
+
+.insiton-error-msg {
+  display: none;
+}
+
+/* Visually hidden utility for live announcements & screen readers */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Client Brand Logos: monochrome charcoal in light mode, inverted crisp light in dark mode */
+:root {
+  --client-logo-filter: grayscale(1) contrast(1.15);
+  --client-logo-opacity: 0.78;
+
+  @media (prefers-color-scheme: dark) {
+    --client-logo-filter: grayscale(1) invert(1) contrast(1.15) brightness(1.08);
+    --client-logo-opacity: 0.84;
+  }
+}
+
+:root[data-theme="light"],
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  --client-logo-filter: grayscale(1) contrast(1.15);
+  --client-logo-opacity: 0.78;
+}
+
+:root[data-theme="dark"],
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  --client-logo-filter: grayscale(1) invert(1) contrast(1.15) brightness(1.08);
+  --client-logo-opacity: 0.84;
+}
+
+.client-logo-img {
+  filter: var(--client-logo-filter);
+  opacity: var(--client-logo-opacity);
+}
+
+.client-logo-img:hover {
+  opacity: 1;
+}
+
+/* Single-line Infinite Client Logo Marquee */
+@keyframes insiton-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.logo-marquee-mask {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+}
+
+.logo-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: insiton-marquee 30s linear infinite;
+  will-change: transform;
+}
+
+.logo-marquee-viewport:hover .logo-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-marquee-mask {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .logo-marquee-track {
+    animation: none;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .logo-marquee-duplicate {
+    display: none;
+  }
 }
