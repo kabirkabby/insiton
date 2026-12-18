@@ -12,9 +12,9 @@ export const siteSettingsType = defineType({
       name: "announcementText",
       title: "Announcement Text",
       type: "string",
-      initialValue: "Now booking new projects for January",
+      initialValue: "Have a product in mind? Book a free 30-min discovery call",
     }),
-    defineField({ name: "announcementHref", title: "Announcement Link", type: "string", initialValue: "/contact" }),
+    defineField({ name: "announcementHref", title: "Announcement Link", type: "string", initialValue: "https://calendly.com/singhkabir77/30min" }),
     defineField({
       name: "studioStats",
       title: "Studio Stats",

@@ -4,16 +4,11 @@ import { z } from "zod";
 
 const ContactSchema = z.object({
   fullName: z.string().trim().min(2, "Please enter your full name."),
-  workEmail: z.string().trim().email("Enter a valid work email address."),
-  company: z.string().trim().min(1, "Please enter your company name."),
-  website: z.string().trim().optional().default(""),
-  serviceNeed: z.string().trim().min(1, "Select what you need."),
-  budget: z.string().trim().min(1, "Select a budget range."),
-  timeline: z.string().trim().min(1, "Select a timeline."),
+  workEmail: z.string().trim().email("Enter a valid email address."),
   details: z
     .string()
     .trim()
-    .min(10, "Please share a few sentences about your project."),
+    .min(10, "Please share a short note about your project."),
 });
 
 export type ContactActionState = {
@@ -28,11 +23,6 @@ export async function submitContactForm(
   const parsed = ContactSchema.safeParse({
     fullName: formData.get("fullName"),
     workEmail: formData.get("workEmail"),
-    company: formData.get("company"),
-    website: formData.get("website") || "",
-    serviceNeed: formData.get("serviceNeed"),
-    budget: formData.get("budget"),
-    timeline: formData.get("timeline"),
     details: formData.get("details"),
   });
 
@@ -59,15 +49,10 @@ export async function submitContactForm(
           from: "Insiton Inquiries <onboarding@resend.dev>",
           to: [toEmail],
           reply_to: parsed.data.workEmail,
-          subject: `New project inquiry from ${parsed.data.company}`,
+          subject: `New project inquiry from ${parsed.data.fullName}`,
           text: [
             `Name: ${parsed.data.fullName}`,
             `Email: ${parsed.data.workEmail}`,
-            `Company: ${parsed.data.company}`,
-            `Website: ${parsed.data.website || "N/A"}`,
-            `Need: ${parsed.data.serviceNeed}`,
-            `Budget: ${parsed.data.budget}`,
-            `Timeline: ${parsed.data.timeline}`,
             "",
             parsed.data.details,
           ].join("\n"),

@@ -25,6 +25,7 @@ import { BrandMark } from "./BrandMark";
 import { ThemeToggle } from "./ThemeToggle";
 import { LinkButton } from "@/components/ui/Button";
 import { FlutedGlassFrame } from "@/components/ui/FlutedGlassFrame";
+import { CALENDLY_URL } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 type MenuKey = "services" | "work" | "company" | null;
@@ -148,8 +149,7 @@ export function Navbar({
               className={cn(
                 "inline-flex items-center gap-1 rounded-lg px-3 py-2 text-nav transition-colors",
                 openMenu === "company" ||
-                  pathname.startsWith("/about") ||
-                  pathname.startsWith("/journal")
+                  pathname.startsWith("/about")
                   ? "text-text-primary bg-surface-muted/70"
                   : "text-text-body hover:text-text-primary"
               )}
@@ -185,7 +185,7 @@ export function Navbar({
           <LinkButton href="/contact" variant="secondary" size="sm">
             Contact
           </LinkButton>
-          <LinkButton href="/contact" variant="primary" size="sm">
+          <LinkButton href={CALENDLY_URL} variant="primary" size="sm">
             Book a call
           </LinkButton>
         </div>
@@ -280,7 +280,7 @@ export function Navbar({
                         Talk directly with a founding partner for 25 minutes with no sales pitch, just practical scope advice.
                       </p>
                     </div>
-                    <LinkButton href="/contact" variant="primary" size="sm" className="mt-4 w-fit">
+                    <LinkButton href={CALENDLY_URL} variant="primary" size="sm" className="mt-4 w-fit">
                       Book a call
                     </LinkButton>
                   </div>
@@ -375,20 +375,6 @@ export function Navbar({
                         <ArrowRight className="h-4 w-4 text-text-muted opacity-0 group-hover:opacity-100 transition-opacity" />
                       </Link>
                       <Link
-                        href="/journal"
-                        className="group flex items-center justify-between rounded-xl p-3.5 hover:bg-surface-muted transition-colors"
-                      >
-                        <div>
-                          <div className="text-label group-hover:text-accent transition-colors">
-                            Journal
-                          </div>
-                          <div className="text-caption">
-                            Notes on research, design systems, and shipping.
-                          </div>
-                        </div>
-                        <ArrowRight className="h-4 w-4 text-text-muted opacity-0 group-hover:opacity-100 transition-opacity" />
-                      </Link>
-                      <Link
                         href="/contact"
                         className="group flex items-center justify-between rounded-xl p-3.5 hover:bg-surface-muted transition-colors"
                       >
@@ -471,7 +457,6 @@ export function Navbar({
                   { label: "Work", href: "/work" },
                   { label: "Services", href: "/services" },
                   { label: "About", href: "/about" },
-                  { label: "Journal", href: "/journal" },
                   { label: "Contact", href: "/contact" },
                 ].map((item) => (
                   <Link
@@ -495,7 +480,7 @@ export function Navbar({
                   </a>
                 </div>
                 <LinkButton
-                  href="/contact"
+                  href={CALENDLY_URL}
                   variant="primary"
                   size="lg"
                   className="w-full"

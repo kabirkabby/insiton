@@ -1,18 +1,13 @@
 import type { MetadataRoute } from "next";
-import {
-  getJournalArticles,
-  getProjects,
-  getServices,
-} from "@/sanity/lib/data";
+import { getProjects, getServices } from "@/sanity/lib/data";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl =
     process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
-  const [projects, services, articles] = await Promise.all([
+  const [projects, services] = await Promise.all([
     getProjects(),
     getServices(),
-    getJournalArticles(),
   ]);
 
   const staticRoutes = [
@@ -20,7 +15,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/work",
     "/services",
     "/about",
-    "/journal",
     "/contact",
     "/privacy",
     "/terms",
@@ -36,10 +30,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
     ...services.map((s) => ({
       url: `${baseUrl}/services/${s.slug}`,
-      lastModified: new Date(),
-    })),
-    ...articles.map((a) => ({
-      url: `${baseUrl}/journal/${a.slug}`,
       lastModified: new Date(),
     })),
   ];

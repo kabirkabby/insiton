@@ -1,13 +1,16 @@
+import { Calendar } from "lucide-react";
 import type { Metadata } from "next";
 import { getFaqs, getSiteSettings } from "@/sanity/lib/data";
 import { BlurTextReveal } from "@/components/motion/BlurTextReveal";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
+import { LinkButton } from "@/components/ui/Button";
+import { CALENDLY_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Tell us about your product. A founding partner at Insiton will reply within one business day.",
+    "Tell us what you are building and how we can help. A founding partner at Insiton will reply within one business day.",
 };
 
 export default async function ContactPage() {
@@ -29,8 +32,21 @@ export default async function ContactPage() {
                 immediate
               />
               <p className="text-lead">
-                Two project slots are open for January. Share a few details and a founding partner will respond within one business day.
+                Great ideas deserve to be built right. Whether you are launching something new, refining an existing product, setting up private AI, or preparing for DPDP compliance, share what you are building and let&apos;s figure out the cleanest way to bring it to life.
               </p>
+            </div>
+
+            <div className="rounded-2xl border border-border bg-surface-muted/60 p-5 space-y-3">
+              <div className="flex items-center gap-2 text-label text-text-primary">
+                <Calendar className="h-4 w-4 text-accent" />
+                <span>Prefer talking live?</span>
+              </div>
+              <p className="text-small">
+                Pick a 30-minute slot directly on our calendar to walk through your idea, goals, and timeline.
+              </p>
+              <LinkButton href={CALENDLY_URL} variant="primary" size="md">
+                Schedule on Calendly
+              </LinkButton>
             </div>
 
             <div className="space-y-4 border-t border-border pt-6 text-sm">

@@ -1168,8 +1168,8 @@ export const FALLBACK_SITE_SETTINGS: SiteSettings = {
   studioName: "Insiton",
   announcementEnabled: true,
   announcementBadge: "New",
-  announcementText: "Now booking new projects for January",
-  announcementHref: "/contact",
+  announcementText: "Have a product in mind? Book a free 30-min discovery call",
+  announcementHref: "https://calendly.com/singhkabir77/30min",
   studioStats: [
     {
       value: "2021",
@@ -1246,10 +1246,8 @@ export const FALLBACK_SITE_SETTINGS: SiteSettings = {
   contactPhone: "+91 99151 66650",
   contactAddress: "New Delhi, India",
   socialLinks: [
-    { platform: "x", url: "https://x.com" },
-    { platform: "linkedin", url: "https://linkedin.com" },
-    { platform: "dribbble", url: "https://dribbble.com" },
-    { platform: "instagram", url: "https://instagram.com" },
+    { platform: "x", url: "https://x.com/KabirKabby" },
+    { platform: "linkedin", url: "https://www.linkedin.com/in/kabirsingh77/" },
   ],
 };
 

@@ -79,11 +79,6 @@ export function Footer({ settings }: { settings: SiteSettings }) {
                     Services
                   </Link>
                 </li>
-                <li>
-                  <Link href="/about" className="text-text-primary hover:text-accent transition-colors">
-                    About
-                  </Link>
-                </li>
               </ul>
             </div>
 
@@ -94,8 +89,8 @@ export function Footer({ settings }: { settings: SiteSettings }) {
               </h3>
               <ul className="space-y-2.5 text-sm">
                 <li>
-                  <Link href="/journal" className="text-text-primary hover:text-accent transition-colors">
-                    Journal
+                  <Link href="/about" className="text-text-primary hover:text-accent transition-colors">
+                    About
                   </Link>
                 </li>
                 <li>

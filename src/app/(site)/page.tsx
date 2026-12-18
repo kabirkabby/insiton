@@ -18,6 +18,7 @@ import { WorkTabs } from "@/components/sections/WorkTabs";
 import { ValueBento } from "@/components/sections/ValueBento";
 import { ReviewCarousel } from "@/components/sections/ReviewCarousel";
 import { ClosingCta } from "@/components/layout/ClosingCta";
+import { CALENDLY_URL } from "@/lib/constants";
 
 export default async function HomePage() {
   const [projects, reviews, homeFaqs] = await Promise.all([
@@ -47,7 +48,7 @@ export default async function HomePage() {
           </FadeInSection>
           <FadeInSection immediate delay={0.2} y={10}>
             <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
-              <LinkButton href="/contact" variant="primary" size="lg">
+              <LinkButton href={CALENDLY_URL} variant="primary" size="lg">
                 Book a call
               </LinkButton>
               <LinkButton href="/work" variant="secondary" size="lg">

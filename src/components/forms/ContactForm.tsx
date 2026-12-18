@@ -1,6 +1,7 @@
 "use client";
 
 import { useActionState, useEffect, useRef } from "react";
+import Link from "next/link";
 import { AlertCircle, CheckCircle2, Loader2 } from "lucide-react";
 import {
   submitContactForm,
@@ -40,7 +41,6 @@ export function ContactForm() {
       if (
         !(
           el instanceof HTMLInputElement ||
-          el instanceof HTMLSelectElement ||
           el instanceof HTMLTextAreaElement
         )
       ) {
@@ -81,14 +81,13 @@ export function ContactForm() {
       }
     };
 
-    const controls = form.querySelectorAll("input, select, textarea");
+    const controls = form.querySelectorAll("input, textarea");
     controls.forEach((c) => c.setAttribute("aria-invalid", "false"));
 
     const onBlur = (e: Event) => {
       if (
         !CSS.supports("selector(:user-invalid)") &&
         (e.target instanceof HTMLInputElement ||
-          e.target instanceof HTMLSelectElement ||
           e.target instanceof HTMLTextAreaElement)
       ) {
         e.target.classList.toggle(
@@ -103,7 +102,6 @@ export function ContactForm() {
       if (
         !CSS.supports("selector(:user-invalid)") &&
         (e.target instanceof HTMLInputElement ||
-          e.target instanceof HTMLSelectElement ||
           e.target instanceof HTMLTextAreaElement) &&
         e.target.classList.contains("user-invalid-fallback")
       ) {
@@ -118,7 +116,6 @@ export function ContactForm() {
     const onInvalid = (e: Event) => {
       if (
         e.target instanceof HTMLInputElement ||
-        e.target instanceof HTMLSelectElement ||
         e.target instanceof HTMLTextAreaElement
       ) {
         if (!CSS.supports("selector(:user-invalid)")) {
@@ -157,198 +154,54 @@ export function ContactForm() {
   return (
     <div className="rounded-2xl border border-border bg-surface p-6 sm:p-8 shadow-xs">
       <div ref={announcerRef} aria-live="polite" className="visually-hidden" />
-      <h2 className="text-large mb-6">Project details</h2>
+      <h2 className="text-large mb-6">Send a quick note</h2>
 
       <form ref={formRef} action={formAction} className="space-y-5">
-        <div className="grid gap-5 sm:grid-cols-2">
-          <div className="space-y-1.5">
-            <label htmlFor="fullName" className="block text-label">
-              Full name
-            </label>
-            <input
-              id="fullName"
-              name="fullName"
-              type="text"
-              required
-              minLength={2}
-              autoComplete="name"
-              placeholder="Alex Rivera"
-              data-error="fullName-error"
-              className="insiton-field w-full rounded-xl border border-border bg-bg px-3.5 py-2.5 text-sm text-text-primary placeholder:text-text-muted/70 focus:border-accent focus:outline-none"
-            />
-            <p
-              id="fullName-error"
-              className="insiton-error-msg items-center gap-1.5 text-xs text-red-600 dark:text-red-400 pt-0.5"
-            >
-              <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span>Please enter your full name.</span>
-            </p>
-          </div>
-
-          <div className="space-y-1.5">
-            <label htmlFor="workEmail" className="block text-label">
-              Work email
-            </label>
-            <input
-              id="workEmail"
-              name="workEmail"
-              type="email"
-              required
-              autoComplete="email"
-              placeholder="alex@company.com"
-              data-error="workEmail-error"
-              className="insiton-field w-full rounded-xl border border-border bg-bg px-3.5 py-2.5 text-sm text-text-primary placeholder:text-text-muted/70 focus:border-accent focus:outline-none"
-            />
-            <p
-              id="workEmail-error"
-              className="insiton-error-msg items-center gap-1.5 text-xs text-red-600 dark:text-red-400 pt-0.5"
-            >
-              <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span>Enter an email in the format name@company.com.</span>
-            </p>
-          </div>
+        <div className="space-y-1.5">
+          <label htmlFor="fullName" className="block text-label">
+            Full name
+          </label>
+          <input
+            id="fullName"
+            name="fullName"
+            type="text"
+            required
+            minLength={2}
+            autoComplete="name"
+            placeholder="Your name"
+            data-error="fullName-error"
+            className="insiton-field w-full rounded-xl border border-border bg-bg px-3.5 py-2.5 text-sm text-text-primary placeholder:text-text-muted/70 focus:border-accent focus:outline-none"
+          />
+          <p
+            id="fullName-error"
+            className="insiton-error-msg items-center gap-1.5 text-xs text-red-600 dark:text-red-400 pt-0.5"
+          >
+            <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <span>Please enter your full name.</span>
+          </p>
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2">
-          <div className="space-y-1.5">
-            <label htmlFor="company" className="block text-label">
-              Company
-            </label>
-            <input
-              id="company"
-              name="company"
-              type="text"
-              required
-              autoComplete="organization"
-              placeholder="Northgate Software"
-              data-error="company-error"
-              className="insiton-field w-full rounded-xl border border-border bg-bg px-3.5 py-2.5 text-sm text-text-primary placeholder:text-text-muted/70 focus:border-accent focus:outline-none"
-            />
-            <p
-              id="company-error"
-              className="insiton-error-msg items-center gap-1.5 text-xs text-red-600 dark:text-red-400 pt-0.5"
-            >
-              <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span>Please enter your company name.</span>
-            </p>
-          </div>
-
-          <div className="space-y-1.5">
-            <label htmlFor="website" className="block text-label">
-              Website <span className="text-text-muted font-normal">(optional)</span>
-            </label>
-            <input
-              id="website"
-              name="website"
-              type="url"
-              autoComplete="url"
-              placeholder="https://company.com"
-              className="insiton-field w-full rounded-xl border border-border bg-bg px-3.5 py-2.5 text-sm text-text-primary placeholder:text-text-muted/70 focus:border-accent focus:outline-none"
-            />
-          </div>
-        </div>
-
-        <div className="grid gap-5 sm:grid-cols-3">
-          <div className="space-y-1.5">
-            <label htmlFor="serviceNeed" className="block text-label">
-              What do you need?
-            </label>
-            <select
-              id="serviceNeed"
-              name="serviceNeed"
-              required
-              defaultValue=""
-              data-error="serviceNeed-error"
-              className="insiton-field w-full rounded-xl border border-border bg-bg px-3 py-2.5 text-sm text-text-primary focus:border-accent focus:outline-none"
-            >
-              <option value="" disabled>
-                Select scope
-              </option>
-              <option value="Product design">Product design</option>
-              <option value="Product development (Web, Mobile & Backend)">
-                Product development (Web, Mobile &amp; Backend)
-              </option>
-              <option value="Private AI automation & local in-house tools">
-                Private AI automation &amp; local in-house tools
-              </option>
-              <option value="Data analytics & performance reporting">
-                Data analytics &amp; performance reporting
-              </option>
-              <option value="DPDP Act compliance">DPDP Act compliance</option>
-              <option value="System architecture & automations">
-                System architecture &amp; automations
-              </option>
-              <option value="Brand & website">Brand &amp; website</option>
-              <option value="Pitch decks & launch videos">
-                Pitch decks &amp; launch videos
-              </option>
-              <option value="Full product build (Design + Dev + Launch)">
-                Full product build (Design + Dev + Launch)
-              </option>
-            </select>
-            <p
-              id="serviceNeed-error"
-              className="insiton-error-msg items-center gap-1.5 text-xs text-red-600 dark:text-red-400 pt-0.5"
-            >
-              <span>Select a capability.</span>
-            </p>
-          </div>
-
-          <div className="space-y-1.5">
-            <label htmlFor="budget" className="block text-label">
-              Budget
-            </label>
-            <select
-              id="budget"
-              name="budget"
-              required
-              defaultValue=""
-              data-error="budget-error"
-              className="insiton-field w-full rounded-xl border border-border bg-bg px-3 py-2.5 text-sm text-text-primary focus:border-accent focus:outline-none"
-            >
-              <option value="" disabled>
-                Select range
-              </option>
-              <option value="Under $15k">Under $15k</option>
-              <option value="$15k – $40k">$15k – $40k</option>
-              <option value="$40k – $100k">$40k – $100k</option>
-              <option value="$100k+">$100k+</option>
-              <option value="Not sure yet">Not sure yet</option>
-            </select>
-            <p
-              id="budget-error"
-              className="insiton-error-msg items-center gap-1.5 text-xs text-red-600 dark:text-red-400 pt-0.5"
-            >
-              <span>Select a budget range.</span>
-            </p>
-          </div>
-
-          <div className="space-y-1.5">
-            <label htmlFor="timeline" className="block text-label">
-              Timeline
-            </label>
-            <select
-              id="timeline"
-              name="timeline"
-              required
-              defaultValue=""
-              data-error="timeline-error"
-              className="insiton-field w-full rounded-xl border border-border bg-bg px-3 py-2.5 text-sm text-text-primary focus:border-accent focus:outline-none"
-            >
-              <option value="" disabled>
-                Select start
-              </option>
-              <option value="Immediately">Immediately</option>
-              <option value="Next 2–4 weeks">Next 2–4 weeks</option>
-              <option value="Next quarter">Next quarter</option>
-            </select>
-            <p
-              id="timeline-error"
-              className="insiton-error-msg items-center gap-1.5 text-xs text-red-600 dark:text-red-400 pt-0.5"
-            >
-              <span>Select a timeline.</span>
-            </p>
-          </div>
+        <div className="space-y-1.5">
+          <label htmlFor="workEmail" className="block text-label">
+            Email
+          </label>
+          <input
+            id="workEmail"
+            name="workEmail"
+            type="email"
+            required
+            autoComplete="email"
+            placeholder="you@company.com"
+            data-error="workEmail-error"
+            className="insiton-field w-full rounded-xl border border-border bg-bg px-3.5 py-2.5 text-sm text-text-primary placeholder:text-text-muted/70 focus:border-accent focus:outline-none"
+          />
+          <p
+            id="workEmail-error"
+            className="insiton-error-msg items-center gap-1.5 text-xs text-red-600 dark:text-red-400 pt-0.5"
+          >
+            <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <span>Enter an email in the format name@company.com.</span>
+          </p>
         </div>
 
         <div className="space-y-1.5">
@@ -358,10 +211,10 @@ export function ContactForm() {
           <textarea
             id="details"
             name="details"
-            rows={4}
+            rows={5}
             required
             minLength={10}
-            placeholder="Tell us about your product, current team, and what you want to ship..."
+            placeholder="Tell us what you are building, what problem you want to solve, and how we can help..."
             data-error="details-error"
             className="insiton-field w-full rounded-xl border border-border bg-bg px-3.5 py-2.5 text-sm text-text-primary placeholder:text-text-muted/70 focus:border-accent focus:outline-none"
           />
@@ -384,6 +237,17 @@ export function ContactForm() {
           </div>
         )}
 
+        <p className="text-caption text-text-muted leading-relaxed">
+          By submitting this form, you consent to Insiton processing your name, email, and project details solely to respond to your inquiry under our{" "}
+          <Link
+            href="/privacy"
+            className="underline underline-offset-2 text-text-primary hover:text-accent transition-colors"
+          >
+            Privacy Notice (DPDP Act, 2023)
+          </Link>
+          .
+        </p>
+
         <ActionButton
           type="submit"
           variant="primary"
@@ -394,7 +258,7 @@ export function ContactForm() {
           {isPending ? (
             <>
               <Loader2 className="h-4 w-4 animate-spin" />
-              <span>Sending…</span>
+              <span>Sending...</span>
             </>
           ) : (
             <span>Send message</span>

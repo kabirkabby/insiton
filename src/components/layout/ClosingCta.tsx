@@ -2,6 +2,7 @@ import { LinkButton } from "@/components/ui/Button";
 import { FlutedGlassFrame } from "@/components/ui/FlutedGlassFrame";
 import { KeystonMockup } from "@/components/mockups/ProductMockups";
 import { FadeInSection } from "@/components/motion/FadeInSection";
+import { CALENDLY_URL } from "@/lib/constants";
 
 export function ClosingCta() {
   return (
@@ -15,7 +16,7 @@ export function ClosingCta() {
                 Tell us what you are building and when you want to ship. A founding partner will reply with a practical plan and timeline within two days.
               </p>
               <div className="pt-1">
-                <LinkButton href="/contact" variant="primary" size="lg">
+                <LinkButton href={CALENDLY_URL} variant="primary" size="lg">
                   Book a call
                 </LinkButton>
               </div>

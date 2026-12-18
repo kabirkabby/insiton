@@ -13,6 +13,7 @@ import { LinkButton } from "@/components/ui/Button";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
 import { ProjectVisual } from "@/components/mockups/ProductMockups";
 import { ClosingCta } from "@/components/layout/ClosingCta";
+import { CALENDLY_URL } from "@/lib/constants";
 
 export async function generateStaticParams() {
   const services = await getServices();
@@ -71,7 +72,7 @@ export default async function ServiceDetailPage({
           />
           <p className="text-lead">{service.overviewBody}</p>
           <div className="flex flex-wrap items-center gap-3 pt-2">
-            <LinkButton href="/contact" variant="primary" size="lg">
+            <LinkButton href={CALENDLY_URL} variant="primary" size="lg">
               Book a call
             </LinkButton>
             <LinkButton href="/work" variant="secondary" size="lg">

@@ -335,7 +335,7 @@ const STEPS: ProcessStep[] = [
   {
     title: "Research and strategy",
     desc: "Week one: we interview your users, audit analytics and operations, and align with your leadership on the highest-impact roadmap.",
-    href: "/journal/running-week-one-our-discovery-playbook",
+    href: "/services/product-design",
     theme: "lilac",
     zClass: "lg:z-10",
     topClass: "lg:top-[88px]",

@@ -34,16 +34,28 @@ export function LinkButton({
   size = "md",
   className,
 }: LinkButtonProps) {
+  const classes = cn(
+    "inline-flex items-center justify-center gap-2 font-medium whitespace-nowrap transition-colors duration-150",
+    variantStyles[variant],
+    sizeStyles[size],
+    className
+  );
+
+  if (href.startsWith("http")) {
+    return (
+      <a
+        href={href}
+        target="_blank"
+        rel="noreferrer noopener"
+        className={classes}
+      >
+        {children}
+      </a>
+    );
+  }
+
   return (
-    <Link
-      href={href}
-      className={cn(
-        "inline-flex items-center justify-center gap-2 font-medium whitespace-nowrap transition-colors duration-150",
-        variantStyles[variant],
-        sizeStyles[size],
-        className
-      )}
-    >
+    <Link href={href} className={classes}>
       {children}
     </Link>
   );

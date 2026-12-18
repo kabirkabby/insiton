@@ -24,16 +24,31 @@ export function AnnouncementBar({
   return (
     <div className="relative bg-surface-dark text-on-image border-b border-white/10">
       <div className="mx-auto flex max-w-[1200px] items-center justify-center px-10 py-2 text-xs sm:text-[13px]">
-        <Link
-          href={href}
-          className="group inline-flex items-center gap-2.5 text-white/90 hover:text-white transition-colors"
-        >
-          <span className="rounded-full bg-white text-[#141416] px-2 py-0.5 text-[11px] font-semibold leading-none">
-            {badge}
-          </span>
-          <span className="truncate">{text}</span>
-          <ArrowRight className="h-3.5 w-3.5 shrink-0 transition-transform group-hover:translate-x-0.5" />
-        </Link>
+        {href.startsWith("http") ? (
+          <a
+            href={href}
+            target="_blank"
+            rel="noreferrer noopener"
+            className="group inline-flex items-center gap-2.5 text-white/90 hover:text-white transition-colors"
+          >
+            <span className="rounded-full bg-white text-[#141416] px-2 py-0.5 text-[11px] font-semibold leading-none">
+              {badge}
+            </span>
+            <span className="truncate">{text}</span>
+            <ArrowRight className="h-3.5 w-3.5 shrink-0 transition-transform group-hover:translate-x-0.5" />
+          </a>
+        ) : (
+          <Link
+            href={href}
+            className="group inline-flex items-center gap-2.5 text-white/90 hover:text-white transition-colors"
+          >
+            <span className="rounded-full bg-white text-[#141416] px-2 py-0.5 text-[11px] font-semibold leading-none">
+              {badge}
+            </span>
+            <span className="truncate">{text}</span>
+            <ArrowRight className="h-3.5 w-3.5 shrink-0 transition-transform group-hover:translate-x-0.5" />
+          </Link>
+        )}
         <button
           type="button"
           onClick={() => setDismissed(true)}
