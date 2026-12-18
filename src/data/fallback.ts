@@ -45,7 +45,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     approachTitle:
       "From foundational research and mascot-led branding to an AI-native SaaS system.",
     approachBody:
-      "We partnered with ReXruiters across strategy, rebranding, product planning, and UI/UX—creating a scalable design system for skills-first hiring workflows alongside custom mascot design, motion launch video production, and investor pitch presentations.",
+      "We partnered with ReXruiters across strategy, rebranding, product planning, and UI/UX, creating a scalable design system for skills-first hiring workflows alongside custom mascot design, motion launch video production, and investor pitch presentations.",
     deliverablesHighlight: [
       "Brand strategy, visual rebranding, custom mascot design & scalable component design system",
       "Product research, capability-matching UX flows & full-stack SaaS web application design",
@@ -67,19 +67,19 @@ export const FALLBACK_PROJECTS: Project[] = [
       "/images/projects/rexruiters/slide-13.webp",
     ],
     galleryCaptions: [
-      "01 · Brand Direction — Hiring today demands speed, clarity, and personality",
-      "02 · Primary Wordmark — ReXruiters logo mark uniting bold geometry and forward motion",
-      "03 · Logo Concept — Custom X mark symbolizing acceleration, search precision & talent intersection",
-      "04 · Brand Color System — Off Red (#FF0015), Eerie Black (#202020), Tropical Indigo (#A695FF) & Yellow (#FFF70A)",
-      "05 · Voice & Tone — Confident, expert, human & modern brand communication pillars",
-      "06 · Meet Rex — Custom brand mascot bringing warmth and purpose to AI-driven hiring",
-      "07 · Mascot Exploration — Iterative character concept directions & expression studies",
-      "08 · 3D Mascot Turnaround — Full 360° character sheet, facial expressions & hoodie detailing",
-      "09 · Two Paths & AI Companion — Candidate and recruiter workspaces guided by Rex AI",
-      "10 · Curated Jobs & Skill Assessments — Role discovery & in-depth candidate evaluation breakdowns",
-      "11 · AI Job Descriptions & Interview Management — Prompt-to-JD generation & unified interview scheduling",
-      "12 · Recruiter Command Center — Active roles, AI match alerts, interview pipeline & Rex candidate recommendations",
-      "13 · Complete Product Suite — Role onboarding, AI job creation, candidate discovery & interview scheduling",
+      "01 · Brand Direction: Hiring today demands speed, clarity, and personality",
+      "02 · Primary Wordmark: ReXruiters logo mark uniting bold geometry and forward motion",
+      "03 · Logo Concept: Custom X mark symbolizing acceleration, search precision & talent intersection",
+      "04 · Brand Color System: Off Red (#FF0015), Eerie Black (#202020), Tropical Indigo (#A695FF) & Yellow (#FFF70A)",
+      "05 · Voice & Tone: Confident, expert, human & modern brand communication pillars",
+      "06 · Meet Rex: Custom brand mascot bringing warmth and purpose to AI-driven hiring",
+      "07 · Mascot Exploration: Iterative character concept directions & expression studies",
+      "08 · 3D Mascot Turnaround: Full 360° character sheet, facial expressions & hoodie detailing",
+      "09 · Two Paths & AI Companion: Candidate and recruiter workspaces guided by Rex AI",
+      "10 · Curated Jobs & Skill Assessments: Role discovery & in-depth candidate evaluation breakdowns",
+      "11 · AI Job Descriptions & Interview Management: Prompt-to-JD generation & unified interview scheduling",
+      "12 · Recruiter Command Center: Active roles, AI match alerts, interview pipeline & Rex candidate recommendations",
+      "13 · Complete Product Suite: Role onboarding, AI job creation, candidate discovery & interview scheduling",
     ],
     featuredOnHome: true,
     order: 0,
@@ -92,7 +92,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     tagline:
       "Digital growth platform & custom CRM for a Gulf News–partnered Dubai luxury real estate advisory.",
     summary:
-      "A RERA-licensed Dubai luxury real estate advisory brand—strategic partner with Gulf News—built to showcase premier waterfront and off-plan developments while converting private buyers, investors, and event attendees through a unified digital ecosystem.",
+      "A RERA-licensed Dubai luxury real estate advisory brand and strategic partner with Gulf News, built to showcase premier waterfront and off-plan developments while converting private buyers, investors, and event attendees through a unified digital ecosystem.",
     year: "2026",
     timeline: "End-to-end build",
     platform: "WordPress · JetEngine · Custom CRM · Webhooks",
@@ -123,7 +123,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     approachTitle:
       "Editorial luxury on the surface, automated CRM & webhook infrastructure underneath.",
     approachBody:
-      "We crafted their brand digitalization and engineered a high-contrast WordPress, Elementor, and JetEngine platform with dynamic community and developer filtering, callback and brochure capture, and Rank Math SEO—wired directly via custom webhooks and Google Apps Script into a bespoke CRM powering multi-table lead capture, outreach across 1,023+ organizations, and automated email sequences.",
+      "We crafted their brand digitalization and engineered a high-contrast WordPress, Elementor, and JetEngine platform with dynamic community and developer filtering, callback and brochure capture, and Rank Math SEO. Everything connects via custom webhooks and Google Apps Script into a bespoke CRM powering multi-table lead capture, outreach across 1,023+ organizations, and automated email sequences.",
     deliverablesHighlight: [
       "Brand digitalization, luxury editorial UI/UX & dynamic property buying system (WordPress, Elementor, JetEngine, Astra)",
       "Custom CRM with 6 live inbound webhook forms, instant autoresponders, company directory & automated email campaigns",
@@ -141,11 +141,11 @@ export const FALLBACK_PROJECTS: Project[] = [
     galleryCaptions: [
       "01 · Editorial luxury homepage co-branded with Gulf News & inline property search",
       "02 · Curated Dubai & Abu Dhabi properties with dynamic JetEngine community, developer & price filtering",
-      "03 · SheOwns | The Property Show 2026 — dedicated visitor & exhibitor registration funnel",
+      "03 · SheOwns | The Property Show 2026: dedicated visitor & exhibitor registration funnel",
       "04 · Premier Dubai developer network (Emaar, Nakheel, Meraas, Aldar, Dubai Properties, LEOS)",
-      "05 · Custom CRM — 6 live inbound webhook pipelines & instant autoresponders (/call, /meta, /brochure, /consultation, /developers, RSVP)",
-      "06 · Custom CRM — Unified leads & 1,023+ companies directory tracking developer & sponsor outreach",
-      "07 · Custom CRM — Automated email campaign manager with live delivery & reply analytics (11.85% reply rate)",
+      "05 · Custom CRM: 6 live inbound webhook pipelines & instant autoresponders (/call, /meta, /brochure, /consultation, /developers, RSVP)",
+      "06 · Custom CRM: Unified leads & 1,023+ companies directory tracking developer & sponsor outreach",
+      "07 · Custom CRM: Automated email campaign manager with live delivery & reply analytics (11.85% reply rate)",
     ],
     featuredOnHome: true,
     order: 1,
@@ -158,7 +158,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     tagline:
       "Real Estate Operating System for Dubai developers and brokerages.",
     summary:
-      "Keyston is an all-in-one PropTech SaaS platform built for Dubai property developers and real estate sales teams—bringing project inventory, multi-channel outreach, automated lead routing, client proposals, and bilingual RERA compliance into one fast, unified workspace.",
+      "Keyston is an all-in-one PropTech SaaS platform built for Dubai property developers and real estate sales teams, bringing project inventory, multi-channel outreach, automated lead routing, client proposals, and bilingual RERA compliance into one fast, unified workspace.",
     year: "2026",
     timeline: "End-to-end build",
     platform: "Web Application (Responsive SaaS)",
@@ -180,11 +180,11 @@ export const FALLBACK_PROJECTS: Project[] = [
     challengeTitle:
       "Developers and sales teams juggled 6–8 disconnected tools across inventory, follow-ups, and RERA compliance.",
     challengeBody:
-      "Real estate sales teams and developers typically juggle 6–8 disconnected tools: spreadsheets for unit availability, scattered PDFs for brochures, separate email and WhatsApp tools for follow-ups, manual portal lead entry, and slow back-and-forth for RERA forms—causing leads to slip through the cracks, lagging response times, and zero real-time visibility into pipeline performance.",
+      "Real estate sales teams and developers typically juggle 6 to 8 disconnected tools: spreadsheets for unit availability, scattered PDFs for brochures, separate email and WhatsApp tools for follow-ups, manual portal lead entry, and slow back-and-forth for RERA forms. Leads slip through the cracks, response times lag, and managers lack real-time visibility into pipeline performance.",
     approachTitle:
       "Connecting the entire property sales lifecycle into one fast revenue engine.",
     approachBody:
-      "We designed and engineered Keyston from the ground up to unify the full property sales lifecycle—combining a live off-plan & distress inventory catalog, automatic lead capture and Hot/Warm/Pool routing from Bayut, Property Finder, Meta Ads, and QR forms, 1-click tracked branded proposals with instant open alerts, multi-channel outreach across WhatsApp, Email, LinkedIn, and Calls, auto-filled bilingual EN/AR RERA Forms A/B/F with secure e-signing, and an executive AED pipeline & agent leaderboard dashboard.",
+      "We designed and engineered Keyston from the ground up to unify the full property sales lifecycle. The platform combines a live off-plan & distress inventory catalog, automatic lead capture and Hot/Warm/Pool routing from Bayut, Property Finder, Meta Ads, and QR forms, 1-click tracked branded proposals with instant open alerts, multi-channel outreach across WhatsApp, Email, LinkedIn, and Calls, auto-filled bilingual EN/AR RERA Forms A/B/F with secure e-signing, and an executive AED pipeline & agent leaderboard dashboard.",
     deliverablesHighlight: [
       "Live Inventory & Distress Catalog: off-plan developer projects, floor-by-floor availability, payment plans & brochure vault",
       "Instant Lead Capture & 1-Click Proposals: Bayut, Property Finder, Meta Ads & QR webhook routing with live view alerts",
@@ -201,14 +201,14 @@ export const FALLBACK_PROJECTS: Project[] = [
       "/images/projects/keyston/slide-08.webp",
     ],
     galleryCaptions: [
-      "01 · Brand Mark & Product Identity — Keyston emblem & desktop product system",
-      "02 · Core Platform Ecosystem — Smart Lead Routing, QR & Dynamic Forms, Multi-Channel Outreach, Portal Webhooks & 1-Click Branded Proposals",
-      "03 · Executive Dashboard — AED pipeline metrics, est. commissions, today's viewing calendar & real-time lead notifications",
-      "04 · Deals & Lead Routing — Hot/Warm/Pool temperature scoring, claimable lead pool & round-robin distribution",
-      "05 · Dubai Projects & Unit Inventory — Developer catalog (Emaar, DAMAC, Nakheel, Sobha), payment plans & handover tracking",
-      "06 · 1-Click Branded Proposals — Shareable waterfront offer decks with live client open rate & WhatsApp delivery",
-      "07 · RERA & UAE Document Templates — Bilingual EN/AR RERA Forms A, B, F, Ejari & MOUs with built-in client e-signing",
-      "08 · Workspace Sign-In & AI Reply Inbox — Unified LinkedIn, Email & WhatsApp classification with instant reply drafting",
+      "01 · Brand Mark & Product Identity: Keyston emblem & desktop product system",
+      "02 · Core Platform Ecosystem: Smart Lead Routing, QR & Dynamic Forms, Multi-Channel Outreach, Portal Webhooks & 1-Click Branded Proposals",
+      "03 · Executive Dashboard: AED pipeline metrics, est. commissions, today's viewing calendar & real-time lead notifications",
+      "04 · Deals & Lead Routing: Hot/Warm/Pool temperature scoring, claimable lead pool & round-robin distribution",
+      "05 · Dubai Projects & Unit Inventory: Developer catalog (Emaar, DAMAC, Nakheel, Sobha), payment plans & handover tracking",
+      "06 · 1-Click Branded Proposals: Shareable waterfront offer decks with live client open rate & WhatsApp delivery",
+      "07 · RERA & UAE Document Templates: Bilingual EN/AR RERA Forms A, B, F, Ejari & MOUs with built-in client e-signing",
+      "08 · Workspace Sign-In & AI Reply Inbox: Unified LinkedIn, Email & WhatsApp classification with instant reply drafting",
     ],
     featuredOnHome: true,
     order: 2,
@@ -237,7 +237,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     liveUrl: "https://nextgenhealthtechacademy.com/",
     heroImageUrl: "/images/projects/nextgen-healthtech-academy/cover.webp",
     keyOutcomes: [
-      "Winner at ELEVATE SHAKTI 2026 — supported through the Atal Incubation Centre, backed by the Government of India and NITI Aayog",
+      "Winner at ELEVATE SHAKTI 2026, supported through the Atal Incubation Centre and backed by the Government of India and NITI Aayog",
       "Recognised through ELEVATE SHAKTI 2026, a Government of Karnataka innovation initiative",
       "Official sponsor of the Bengaluru AI Skill Summit, powered by a unified website, LMS, CRM & lead operations stack",
     ],
@@ -249,7 +249,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     approachTitle:
       "Connected academy storefront, LMS learning workflows, and CRM automation backed by national recognition.",
     approachBody:
-      "We designed and engineered their complete web ecosystem—combining conversion-focused UX and responsive marketing pages with LMS implementation, integrated CRM and lead management pipelines, and streamlined business process workflows built to scale. Alongside this launch, NextGen became a sponsor of the Bengaluru AI Skill Summit and earned recognition as a winner at ELEVATE SHAKTI 2026—a Government of Karnataka initiative—with support through the Atal Incubation Centre backed by the Government of India and NITI Aayog.",
+      "We designed and engineered their complete web ecosystem, combining conversion-focused UX and responsive marketing pages with LMS implementation, integrated CRM and lead management pipelines, and streamlined business process workflows built to scale. Alongside this launch, NextGen became a sponsor of the Bengaluru AI Skill Summit and earned recognition as a winner at ELEVATE SHAKTI 2026 (a Government of Karnataka initiative) with support through the Atal Incubation Centre backed by the Government of India and NITI Aayog.",
     deliverablesHighlight: [
       "Responsive academy website design, UI/UX architecture & full-stack web engineering",
       "LMS implementation tailored for healthcare workforce readiness and student cohorts",
@@ -260,11 +260,71 @@ export const FALLBACK_PROJECTS: Project[] = [
       "/images/projects/nextgen-healthtech-academy/slide-02.webp",
     ],
     galleryCaptions: [
-      "01 · LMS Executive Dashboard — Live courses, student enrollment trends, revenue analytics & top instructors",
-      "02 · LMS Course Management — Healthcare certification catalog (CareerReady 360°, AI for Healthcare Professionals) with AI course authoring",
+      "01 · LMS Executive Dashboard: Live courses, student enrollment trends, revenue analytics & top instructors",
+      "02 · LMS Course Management: Healthcare certification catalog (CareerReady 360°, AI for Healthcare Professionals) with AI course authoring",
     ],
     featuredOnHome: true,
     order: 3,
+  },
+  {
+    _id: "project-and-investments",
+    slug: "and-investments",
+    clientName: "AND Investments",
+    industry: "Wealth Management & Advisory",
+    tagline:
+      "Distinctive brand identity and digital advisory platform built around personalised wealth management.",
+    summary:
+      "A boutique wealth management and financial advisory firm built around a simple belief: wealth should be as individual as the people who create it. We partnered with AND Investments from the ground up on brand strategy, logo design, visual guidelines, collateral, and a fully developed website.",
+    year: "2025",
+    timeline: "Brand & web build",
+    platform: "Brand & Responsive Web",
+    services: [
+      "Brand Strategy & Positioning",
+      "Brand Identity & Logo Design",
+      "Visual Identity & Guidelines",
+      "Brand Collateral & Assets",
+      "Marketing Website & Calculators",
+    ],
+    visualTheme: "charcoal",
+    liveUrl: "https://www.andinvestments.in/",
+    heroImageUrl: "/images/projects/and-investments/cover.webp",
+    keyOutcomes: [
+      "End-to-end brand strategy, geometric logo mark, and visual identity guidelines",
+      "Bespoke brand pattern language and cohesive executive collateral suite",
+      "Responsive advisory website engineered with interactive financial calculators",
+    ],
+    metrics: [],
+    challengeTitle:
+      "Translating personal, disciplined wealth stewardship into a modern institutional brand.",
+    challengeBody:
+      "AND Investments helps individuals, families, and business owners navigate long-term wealth creation and legacy planning. They needed a ground-up identity and digital platform that communicated credibility and sophistication without feeling cold or transactional.",
+    approachTitle:
+      "A cohesive brand foundation paired with practical interactive planning tools.",
+    approachBody:
+      "We crafted their positioning, bespoke monogram, brand pattern language, and comprehensive identity guidelines, then translated the system into executive collateral and a fast, responsive marketing website featuring interactive financial calculators.",
+    deliverablesHighlight: [
+      "Brand strategy, positioning, logo design, pattern language & brand guidelines",
+      "Executive stationery, presentations & unified brand collateral assets",
+      "Full responsive website development with custom interactive financial calculators",
+    ],
+    galleryImages: [
+      "/images/projects/and-investments/slide-01.webp",
+      "/images/projects/and-investments/slide-02.webp",
+      "/images/projects/and-investments/slide-03.webp",
+      "/images/projects/and-investments/slide-04.webp",
+      "/images/projects/and-investments/slide-05.webp",
+      "/images/projects/and-investments/slide-06.webp",
+    ],
+    galleryCaptions: [
+      "01 · Brand Identity Hero: Gold interlocking AND wordmark & striding leopard emblem over architectural slate",
+      "02 · Brand Philosophy: Advice-first wealth management positioning & sculptural leopard line art",
+      "03 · Logo Marks: Circular institutional seal & primary horizontal wordmark lockup",
+      "04 · Logo Construction: Geometric grid architecture balancing interlocking serif typography and leopard form",
+      "05 · Out-of-Home & Digital: Wealth, Guided by Purpose campaign billboard & mobile advisory experience",
+      "06 · Executive Collateral: Bespoke letterhead, business cards & navy brand folder",
+    ],
+    featuredOnHome: false,
+    order: 4,
   },
   {
     _id: "project-kreative-konnections",
@@ -273,7 +333,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     industry: "Expat Services",
     tagline: "B2B relocation and business advisory brand & web identity for UAE expats.",
     summary:
-      "Kreative Konnections helps expatriates and international founders establish businesses and settle smoothly in the UAE. We led their full rebrand—designing a new geometric mark, brand guidelines, corporate stationery, and responsive website.",
+      "Kreative Konnections helps expatriates and international founders establish businesses and settle smoothly in the UAE. We led their full rebrand, designing a new geometric mark, brand guidelines, corporate stationery, and responsive website.",
     year: "2023",
     timeline: "6 weeks",
     platform: "Brand & Web",
@@ -288,7 +348,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     metrics: [],
     challengeTitle: "Standing out in a crowded UAE corporate advisory market.",
     challengeBody:
-      "Kreative Konnections needed a cohesive, executive-grade identity that communicated trust to international founders relocating to Dubai—replacing fragmented touchpoints across proposals, stationery, and web.",
+      "Kreative Konnections needed a cohesive, executive-grade identity that communicated trust to international founders relocating to Dubai, replacing fragmented touchpoints across proposals, stationery, and web.",
     approachTitle: "A cohesive geometric identity built for both print and web.",
     approachBody:
       "We built a distinctive layered K mark and crimson-neutral visual system documented in a full brand manual, then extended it seamlessly across business proposals, letterheads, mobile UI, and their redesigned corporate website.",
@@ -318,7 +378,7 @@ export const FALLBACK_PROJECTS: Project[] = [
       "/images/projects/kreative-konnections/slide-18.webp",
     ],
     featuredOnHome: false,
-    order: 4,
+    order: 5,
   },
   {
     _id: "project-norbu-homes",
@@ -327,7 +387,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     industry: "Hospitality",
     tagline: "Holiday homes in Dubai designed to feel like your own.",
     summary:
-      "Norbu Homes leases, furnishes, and manages curated vacation homestays across Dubai. We designed their complete brand identity—architectural monogram, visual language, print & guest collateral, and website.",
+      "Norbu Homes leases, furnishes, and manages curated vacation homestays across Dubai. We designed their complete brand identity, including architectural monogram, visual language, print & guest collateral, and website.",
     year: "2022",
     timeline: "6 weeks",
     platform: "Brand & Web",
@@ -368,7 +428,7 @@ export const FALLBACK_PROJECTS: Project[] = [
       "/images/projects/norbu-homes/slide-13.webp",
     ],
     featuredOnHome: false,
-    order: 5,
+    order: 6,
   },
   {
     _id: "project-loomline",
@@ -403,7 +463,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     approachTitle:
       "A calm, bento-inspired brand operating system backed by Next.js and Supabase.",
     approachBody:
-      "We designed and engineered a unified desktop-and-mobile workspace connecting seasonal collection SKUs, 6-stage manufacturer & supplier pipelines, automated follow-up reminders, MOQ-aware reorder intelligence, and launch calendars—complete with Shopify CSV/webhook readiness for Phase 2 scaling.",
+      "We designed and engineered a unified desktop-and-mobile workspace connecting seasonal collection SKUs, 6-stage manufacturer & supplier pipelines, automated follow-up reminders, MOQ-aware reorder intelligence, and launch calendars, complete with Shopify CSV/webhook readiness for Phase 2 scaling.",
     deliverablesHighlight: [
       "Unified Manufacturer & Material Supplier CRM with 6 custom stages, FOB/MOQ tracking, multi-channel conversation logs & follow-up reminders",
       "Collections & SKU Catalog with split-screen specs, COGS/retail/margin tracking, and automated size-matrix Smart Reorder Engine",
@@ -417,71 +477,11 @@ export const FALLBACK_PROJECTS: Project[] = [
       "/images/projects/loomline/slide-05.webp",
     ],
     galleryCaptions: [
-      "01 · Brand Command Center — Smart reorder alerts, launch to-dos, overdue follow-up reminders & team pulse",
-      "02 · Collections & Product SKUs — Pastel seasonal drop cards with split-screen COGS, retail & gross margin inspector",
-      "03 · Manufacturers & Factories — 6-stage sourcing pipeline, FOB/MOQ lead-time tracking & multi-channel conversation logs",
-      "04 · Inventory & Smart Reorder Engine — Size-level stock matrix & factory-MOQ-aware purchase order recommendations",
-      "05 · Brand Tasks — Team execution board for sampling reviews, factory deposits, lookbook shoots & launch operations",
-    ],
-    featuredOnHome: false,
-    order: 6,
-  },
-  {
-    _id: "project-and-investments",
-    slug: "and-investments",
-    clientName: "AND Investments",
-    industry: "Wealth Management & Advisory",
-    tagline:
-      "Distinctive brand identity and digital advisory platform built around personalised wealth management.",
-    summary:
-      "A boutique wealth management and financial advisory firm built around a simple belief: wealth should be as individual as the people who create it. We partnered with AND Investments from the ground up on brand strategy, logo design, visual guidelines, collateral, and a fully developed website.",
-    year: "2025",
-    timeline: "Brand & web build",
-    platform: "Brand & Responsive Web",
-    services: [
-      "Brand Strategy & Positioning",
-      "Brand Identity & Logo Design",
-      "Visual Identity & Guidelines",
-      "Brand Collateral & Assets",
-      "Marketing Website & Calculators",
-    ],
-    visualTheme: "charcoal",
-    liveUrl: "https://www.andinvestments.in/",
-    heroImageUrl: "/images/projects/and-investments/cover.webp",
-    keyOutcomes: [
-      "End-to-end brand strategy, geometric logo mark, and visual identity guidelines",
-      "Bespoke brand pattern language and cohesive executive collateral suite",
-      "Responsive advisory website engineered with interactive financial calculators",
-    ],
-    metrics: [],
-    challengeTitle:
-      "Translating personal, disciplined wealth stewardship into a modern institutional brand.",
-    challengeBody:
-      "AND Investments helps individuals, families, and business owners navigate long-term wealth creation and legacy planning. They needed a ground-up identity and digital platform that communicated credibility and sophistication without feeling cold or transactional.",
-    approachTitle:
-      "A cohesive brand foundation paired with practical interactive planning tools.",
-    approachBody:
-      "We crafted their positioning, bespoke monogram, brand pattern language, and comprehensive identity guidelines—then translated the system into executive collateral and a fast, responsive marketing website featuring interactive financial calculators.",
-    deliverablesHighlight: [
-      "Brand strategy, positioning, logo design, pattern language & brand guidelines",
-      "Executive stationery, presentations & unified brand collateral assets",
-      "Full responsive website development with custom interactive financial calculators",
-    ],
-    galleryImages: [
-      "/images/projects/and-investments/slide-01.webp",
-      "/images/projects/and-investments/slide-02.webp",
-      "/images/projects/and-investments/slide-03.webp",
-      "/images/projects/and-investments/slide-04.webp",
-      "/images/projects/and-investments/slide-05.webp",
-      "/images/projects/and-investments/slide-06.webp",
-    ],
-    galleryCaptions: [
-      "01 · Brand Identity Hero — Gold interlocking AND wordmark & striding leopard emblem over architectural slate",
-      "02 · Brand Philosophy — Advice-first wealth management positioning & sculptural leopard line art",
-      "03 · Logo Marks — Circular institutional seal & primary horizontal wordmark lockup",
-      "04 · Logo Construction — Geometric grid architecture balancing interlocking serif typography and leopard form",
-      "05 · Out-of-Home & Digital — Wealth, Guided by Purpose campaign billboard & mobile advisory experience",
-      "06 · Executive Collateral — Bespoke letterhead, business cards & navy brand folder",
+      "01 · Brand Command Center: Smart reorder alerts, launch to-dos, overdue follow-up reminders & team pulse",
+      "02 · Collections & Product SKUs: Pastel seasonal drop cards with split-screen COGS, retail & gross margin inspector",
+      "03 · Manufacturers & Factories: 6-stage sourcing pipeline, FOB/MOQ lead-time tracking & multi-channel conversation logs",
+      "04 · Inventory & Smart Reorder Engine: Size-level stock matrix & factory-MOQ-aware purchase order recommendations",
+      "05 · Brand Tasks: Team execution board for sampling reviews, factory deposits, lookbook shoots & launch operations",
     ],
     featuredOnHome: false,
     order: 7,
@@ -520,7 +520,7 @@ export const FALLBACK_PROJECTS: Project[] = [
     approachTitle:
       "Research-led mobile architecture built for fast portfolio discovery and casting workflows.",
     approachBody:
-      "We conducted user research, surveys, persona modeling, and journey mapping before structuring the full information architecture and user flows—delivering wireframes, a scalable mobile design system, interactive prototypes, and production-ready developer handoff specs for iOS and Android.",
+      "We conducted user research, surveys, persona modeling, and journey mapping before structuring the full information architecture and user flows, delivering wireframes, a scalable mobile design system, interactive prototypes, and production-ready developer handoff specs for iOS and Android.",
     deliverablesHighlight: [
       "UX research, surveys, personas, journey maps & complete mobile information architecture",
       "End-to-end iOS & Android UI/UX design system, wireframes & searchable talent portfolio flows",
@@ -533,10 +533,10 @@ export const FALLBACK_PROJECTS: Project[] = [
       "/images/projects/filmylog/slide-04.webp",
     ],
     galleryCaptions: [
-      "01 · Mobile Onboarding — Brand storytelling screens welcoming directors, crew, and recruiters onto Filmylog",
-      "02 · Core Mobile Experience — Community Floor feed, verified filmmaker profile & searchable Your Circle networking",
-      "03 · Information Architecture & User Flows — Complete mobile flow map spanning onboarding, profile setup, feed, search, jobs & messages",
-      "04 · Filmylog Design System — Primary purple & gold color palette, Geist & Urbanist typography, interactive controls & post card components",
+      "01 · Mobile Onboarding: Brand storytelling screens welcoming directors, crew, and recruiters onto Filmylog",
+      "02 · Core Mobile Experience: Community Floor feed, verified filmmaker profile & searchable Your Circle networking",
+      "03 · Information Architecture & User Flows: Complete mobile flow map spanning onboarding, profile setup, feed, search, jobs & messages",
+      "04 · Filmylog Design System: Primary purple & gold color palette, Geist & Urbanist typography, interactive controls & post card components",
     ],
     featuredOnHome: false,
     order: 8,
@@ -583,7 +583,7 @@ export const FALLBACK_SERVICES: ServiceItem[] = [
     timeline: "6 to 16 weeks",
     startingPrice: "End-to-end build",
     overviewBody:
-      "We don't stop at Figma handoff. Our product engineers build modern, high-throughput web applications, concurrent backend services and APIs, and native mobile experiences—shipping clean, maintainable repositories you own completely.",
+      "We don't stop at Figma handoff. Our product engineers build modern, high-throughput web applications, concurrent backend services and APIs, and native mobile experiences, shipping clean, maintainable repositories you own completely.",
     includedItems: [
       "Production web applications built for speed, SEO, and resilience",
       "High-throughput backend services, cloud infrastructure, and REST/gRPC APIs",
@@ -610,7 +610,7 @@ export const FALLBACK_SERVICES: ServiceItem[] = [
     timeline: "4 to 10 weeks",
     startingPrice: "Private deployment",
     overviewBody:
-      "Your sensitive company records, customer data, and proprietary IP should not have to leave your infrastructure to benefit from AI. We design and engineer custom AI automations and in-house operational tools that run directly on your local servers or private VPC—giving your team speed and automation with zero third-party model lock-in or external data leakage.",
+      "Your sensitive company records, customer data, and proprietary IP should not have to leave your infrastructure to benefit from AI. We design and engineer custom AI automations and in-house operational tools that run directly on your local servers or private VPC, giving your business speed and automation with zero third-party model lock-in or external data leakage.",
     includedItems: [
       "Local & private-server deployment of open-weights LLMs, RAG search, and document pipelines",
       "Custom internal tools built for support, ops, sales, finance, and reporting",
@@ -664,7 +664,7 @@ export const FALLBACK_SERVICES: ServiceItem[] = [
     timeline: "3 to 6 weeks",
     startingPrice: "Legal + engineering",
     overviewBody:
-      "Complying with India's Digital Personal Data Protection Act (DPDPA) requires more than copying a generic privacy policy. With a dedicated Chief Legal Officer working alongside our product engineers, we audit every personal data touchpoint across your apps, APIs, and vendors—and ship compliant consent notices, preference centers, grievance workflows, and technical safeguards directly into your product.",
+      "Complying with India's Digital Personal Data Protection Act (DPDPA) requires more than copying a generic privacy policy. With a dedicated Chief Legal Officer working alongside our product engineers, we audit every personal data touchpoint across your apps, APIs, and vendors, then ship compliant consent notices, preference centers, grievance workflows, and technical safeguards directly into your product.",
     includedItems: [
       "End-to-end DPDP Act gap assessment across web, mobile apps, databases, and third-party processors",
       "Clear itemized consent notices, purpose limitation mapping, and multi-language readiness",
@@ -782,14 +782,14 @@ export const FALLBACK_JOURNAL: JournalArticle[] = [
         heading: "Stop asking customers what they want built",
         paragraphs: [
           "Across more than 400 interviews for logistics, fintech, and healthcare software teams, the single biggest mistake founders make is asking users to design the solution. When someone asks for 'a CSV export button,' they are usually telling you that your reporting view doesn't answer the question they need to bring to Monday's meeting.",
-          "Instead of logging feature requests verbatim, we ask participants to share their screen and walk through the last time they completed the task in the wild—spreadsheets, sticky notes, Slack pings and all.",
+          "Instead of logging feature requests verbatim, we ask participants to share their screen and walk through the last time they completed the task in the wild, spreadsheets, sticky notes, and Slack pings included.",
         ],
       },
       {
         heading: "Watch the workarounds, not the wishlists",
         paragraphs: [
           "Every mature SaaS category has shadow workflows living beside the product. At Halyard, dispatchers had invented a color-coded emoji convention in WhatsApp because the dashboard couldn't distinguish a five-minute traffic delay from a missed dock slot.",
-          "Fixing the underlying signal cut inbound broker phone calls by a third within six weeks of launch—something no feature survey would have uncovered cleanly.",
+          "Fixing the underlying signal cut inbound broker phone calls by a third within six weeks of launch, something no feature survey would have uncovered cleanly.",
         ],
       },
       {
@@ -842,7 +842,7 @@ export const FALLBACK_JOURNAL: JournalArticle[] = [
     publishedDate: "2026-08-30",
     readTime: "5 min read",
     excerpt:
-      "Why most early-stage startups overbuild Figma libraries too soon—and the lean 28-component core that scales cleanly to Series B.",
+      "Why most early-stage startups overbuild Figma libraries too soon, and the lean 28-component core that scales cleanly to Series B.",
     authorName: "Henrik Lind",
     authorRole: "Design Systems Lead",
     coverTheme: "lilac",
@@ -938,56 +938,56 @@ export const FALLBACK_JOURNAL: JournalArticle[] = [
 
 export const FALLBACK_REVIEWS: ReviewItem[] = [
   {
-    _id: "review-fennel",
+    _id: "review-rexruiters",
     quote:
-      "Insiton rebuilt our entire patient intake in ten weeks without adding a single meeting to our calendar. Completion jumped from 58% to 89% the month we shipped.",
-    authorName: "Omar Haddad",
-    authorRole: "Co-founder & CEO",
-    companyName: "Fennel",
+      "Insiton helped shape ReXruiters from the ground up. They nailed our rebrand, custom Rex mascot, product experience, launch video, and investor deck without needing hand-holding at any stage.",
+    authorName: "Aakash Singh",
+    authorRole: "CEO",
+    companyName: "ReXruiters",
     rating: 5,
     featured: true,
     order: 1,
   },
   {
-    _id: "review-ledgerly",
+    _id: "review-aurex-privy-estate",
     quote:
-      "Their weekly Thursday prototypes kept our engineering squad moving at twice our usual pace. Every edge case and responsive state was thought through before sprint planning.",
-    authorName: "Claire Dubois",
-    authorRole: "Head of Product",
-    companyName: "Ledgerly",
+      "They built more than a luxury real estate website for us. Having our property listings, event funnels, and custom CRM wired together transformed how fast our advisors respond to Dubai buyers.",
+    authorName: "Gaurav Sharma",
+    authorRole: "Co-Founder",
+    companyName: "Aurex Privy Estate",
     rating: 5,
     featured: true,
     order: 2,
   },
   {
-    _id: "review-wayline",
+    _id: "review-nextgen-healthtech-academy",
     quote:
-      "Working with Insiton felt like hiring two staff designers who already knew our stack. They challenged weak assumptions with real customer evidence and shipped immaculate work.",
-    authorName: "Aisha Bello",
-    authorRole: "VP Engineering",
-    companyName: "Wayline",
+      "Insiton connected our academy website, LMS, CRM, and lead operations into one dependable setup. That foundation helped us scale cohorts smoothly and support milestones like ELEVATE SHAKTI 2026.",
+    authorName: "Gayatri Rao",
+    authorRole: "",
+    companyName: "NextGen HealthTech Academy",
     rating: 5,
     featured: true,
     order: 3,
   },
   {
-    _id: "review-tessera",
+    _id: "review-acru",
     quote:
-      "Rare to find a studio that understands semantic CSS tokens and React prop ergonomics as deeply as visual hierarchy. Our v1 launched ahead of schedule.",
-    authorName: "Marcus Lindqvist",
+      "Instead of pushing us into a rigid template, Insiton engineered a custom-coded ecommerce storefront tailored to our Mumbai clothing brand. Pages load fast, checkout feels effortless, and managing drops is simple.",
+    authorName: "Umang Gala",
     authorRole: "Founder",
-    companyName: "Tessera",
+    companyName: "Acru",
     rating: 5,
     featured: true,
     order: 4,
   },
   {
-    _id: "review-kettle",
+    _id: "review-sarivon-capital",
     quote:
-      "They watched 5 AM kitchen prep sessions before drawing a single wireframe. Our head chefs adopted the new tablet flow on day one with zero training.",
-    authorName: "Priya Nair",
-    authorRole: "COO",
-    companyName: "Kettle",
+      "Working with Insiton gave Sarivon Capital a sharp, credible web presence built for decision-makers. Their team understood our financial advisory positioning quickly and delivered cleanly on schedule.",
+    authorName: "Rahul Chhabra",
+    authorRole: "",
+    companyName: "Sarivon Capital",
     rating: 5,
     featured: true,
     order: 5,
@@ -1000,7 +1000,7 @@ export const FALLBACK_FAQS: FaqItem[] = [
     _id: "faq-home-1",
     question: "How do engagements and scoping work?",
     answer:
-      "We tailor engagements around what you need shipped—from end-to-end product design and engineering to private on-premise AI automations, deep-dive data analytics reports, or DPDP Act compliance. After a 25-minute intro call, we send a clear scope and timeline within two days.",
+      "We tailor engagements around what you need shipped, from end-to-end product design and engineering to private on-premise AI automations, deep-dive data analytics reports, or DPDP Act compliance. After a 25-minute intro call, we send a clear scope and timeline within two days.",
     category: "home",
     order: 1,
   },
@@ -1032,7 +1032,7 @@ export const FALLBACK_FAQS: FaqItem[] = [
     _id: "faq-home-5",
     question: "Can you work across global time zones?",
     answer:
-      "Our team is based in New Delhi and works daily with founders and enterprise teams across India, the UAE, Europe, and the US—combining overlapping live working hours with crisp async Loom updates.",
+      "Our team is based in New Delhi and works daily with founders and enterprise businesses across India, the UAE, Europe, and the US, combining overlapping live working hours with crisp async Loom updates.",
     category: "home",
     order: 5,
   },
@@ -1040,7 +1040,7 @@ export const FALLBACK_FAQS: FaqItem[] = [
     _id: "faq-home-6",
     question: "Who owns the code, designs, and assets?",
     answer:
-      "You own 100% of every repository, Figma system, architecture document, pitch deck, and video asset we create from day one—with clean documentation so your team can scale without lock-in.",
+      "You own 100% of every repository, Figma system, architecture document, pitch deck, and video asset we create from day one, with clean documentation so your team can scale without lock-in.",
     category: "home",
     order: 6,
   },
@@ -1049,7 +1049,7 @@ export const FALLBACK_FAQS: FaqItem[] = [
     _id: "faq-services-1",
     question: "Can we combine Product design and full-stack development?",
     answer:
-      "Yes—most clients engage Insiton as one unified product team covering research, UI/UX, full-stack engineering, and launch collateral so nothing gets lost in handoff.",
+      "Yes. Most clients engage Insiton as one unified business partner covering research, UI/UX, full-stack engineering, and launch collateral so nothing gets lost in handoff.",
     category: "services",
     order: 1,
   },
@@ -1074,7 +1074,7 @@ export const FALLBACK_FAQS: FaqItem[] = [
     _id: "faq-pricing-1",
     question: "What is the difference between Part-time and Studio?",
     answer:
-      "Part-time gives you one senior designer three days a week—ideal for post-launch iteration, design systems, or steady feature work. Studio pairs two senior specialists five days a week for full product redesigns or 0-to-1 launches.",
+      "Part-time gives you one senior designer three days a week, ideal for post-launch iteration, design systems, or steady feature work. Studio pairs two senior specialists five days a week for full product redesigns or 0-to-1 launches.",
     category: "pricing",
     order: 1,
   },
@@ -1099,7 +1099,7 @@ export const FALLBACK_FAQS: FaqItem[] = [
     _id: "faq-contact-1",
     question: "How fast will we hear back after sending a message?",
     answer:
-      "A founding partner replies within one business day—usually the same afternoon—with two suggested times for a 25-minute intro call.",
+      "A founding partner replies within one business day, usually the same afternoon, with two suggested times for a 25-minute intro call.",
     category: "contact",
     order: 1,
   },
@@ -1177,7 +1177,7 @@ export const FALLBACK_SITE_SETTINGS: SiteSettings = {
       detail: "Five years designing, engineering, and launching software",
     },
     {
-      value: "100+",
+      value: "75+",
       label: "Projects shipped",
       detail: "Across media, healthcare, govtech, conservation, and SaaS",
     },
@@ -1196,7 +1196,7 @@ export const FALLBACK_SITE_SETTINGS: SiteSettings = {
     {
       id: "part-time",
       name: "Part-time",
-      description: "Steady senior design support for growing product teams.",
+      description: "Steady senior design support for growing businesses.",
       monthlyPrice: "€7,800",
       quarterlyPrice: "€7,020",
       isPopular: false,
@@ -1243,7 +1243,7 @@ export const FALLBACK_SITE_SETTINGS: SiteSettings = {
     },
   ],
   contactEmail: "hello@insiton.com",
-  contactPhone: "+91 11 4089 2400",
+  contactPhone: "+91 99151 66650",
   contactAddress: "New Delhi, India",
   socialLinks: [
     { platform: "x", url: "https://x.com" },
@@ -1345,6 +1345,19 @@ export const FALLBACK_WEBSITES: WebsiteShowcase[] = [
     order: 2,
   },
   {
+    _id: "website-solar-uv-solutions",
+    name: "Solar UV Solutions",
+    location: "United States",
+    industry: "CleanTech & Industrial Energy",
+    summary:
+      "B2B industrial website showcasing 94%-efficient solar thermal systems engineered to slash commercial boiler heating and steam costs.",
+    liveUrl: "https://solaruvsolutions.com/",
+    screenshotUrl: "/images/websites/solar-uv-solutions.webp",
+    visualTheme: "forest",
+    tag: "Website",
+    order: 3,
+  },
+  {
     _id: "website-cleanity",
     name: "Cleanity",
     location: "New Zealand",
@@ -1355,7 +1368,7 @@ export const FALLBACK_WEBSITES: WebsiteShowcase[] = [
     screenshotUrl: "/images/websites/cleanity.webp",
     visualTheme: "emerald",
     tag: "Website",
-    order: 3,
+    order: 4,
   },
   {
     _id: "website-whiz-ads-bay",
@@ -1368,7 +1381,7 @@ export const FALLBACK_WEBSITES: WebsiteShowcase[] = [
     screenshotUrl: "/images/websites/whiz-ads-bay.webp",
     visualTheme: "orange",
     tag: "Website",
-    order: 4,
+    order: 5,
   },
   {
     _id: "website-bikedilwado",
@@ -1380,19 +1393,6 @@ export const FALLBACK_WEBSITES: WebsiteShowcase[] = [
     liveUrl: "https://bikedilwado.in/",
     screenshotUrl: "/images/websites/bikedilwado.webp",
     visualTheme: "purple",
-    tag: "Website",
-    order: 5,
-  },
-  {
-    _id: "website-solar-uv-solutions",
-    name: "Solar UV Solutions",
-    location: "United States",
-    industry: "CleanTech & Industrial Energy",
-    summary:
-      "B2B industrial website showcasing 94%-efficient solar thermal systems engineered to slash commercial boiler heating and steam costs.",
-    liveUrl: "https://solaruvsolutions.com/",
-    screenshotUrl: "/images/websites/solar-uv-solutions.webp",
-    visualTheme: "forest",
     tag: "Website",
     order: 6,
   },

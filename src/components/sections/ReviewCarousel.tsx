@@ -6,7 +6,7 @@ import type { ReviewItem } from "@/types/cms";
 import { cn } from "@/lib/utils";
 
 export function ReviewCarousel({ reviews }: { reviews: ReviewItem[] }) {
-  const [centerIndex, setCenterIndex] = useState(1 % reviews.length);
+  const [centerIndex, setCenterIndex] = useState(0);
 
   if (reviews.length === 0) return null;
 
@@ -29,7 +29,7 @@ export function ReviewCarousel({ reviews }: { reviews: ReviewItem[] }) {
             ))}
             <span className="ml-2 text-small text-text-muted">4.9 / 5.0 average</span>
           </div>
-          <h2 className="text-h2">Rated 4.9 by 38 software teams</h2>
+          <h2 className="text-h2">Rated 4.9 by founders and businesses</h2>
         </div>
 
         <div className="flex items-center gap-2">
@@ -83,7 +83,7 @@ export function ReviewCarousel({ reviews }: { reviews: ReviewItem[] }) {
                 <div>
                   <div className="text-label">{item.authorName}</div>
                   <div className="text-caption">
-                    {item.authorRole}, {item.companyName}
+                    {item.authorRole ? `${item.authorRole}, ${item.companyName}` : item.companyName}
                   </div>
                 </div>
                 <span className="rounded-full bg-surface-muted border border-border px-2.5 py-0.5 text-[11px] font-medium text-text-muted">

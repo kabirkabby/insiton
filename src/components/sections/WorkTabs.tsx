@@ -15,6 +15,17 @@ import type { Project } from "@/types/cms";
 import { ProjectVisual } from "@/components/mockups/ProductMockups";
 import { cn } from "@/lib/utils";
 
+function getMobileTabLabel(project: Project): string {
+  switch (project.slug) {
+    case "aurex-privy-estate":
+      return "Aurex";
+    case "nextgen-healthtech-academy":
+      return "NextGen";
+    default:
+      return project.clientName;
+  }
+}
+
 function TabIcon({ slug }: { slug: string }) {
   const cls = "h-4 w-4 shrink-0";
   switch (slug) {
@@ -60,7 +71,7 @@ export function WorkTabs({ projects }: { projects: Project[] }) {
       <div
         role="tablist"
         aria-label="Featured client projects"
-        className="grid grid-cols-2 sm:inline-flex sm:flex-wrap gap-1.5 rounded-xl border border-border bg-surface-muted p-1.5"
+        className="flex w-full sm:w-auto sm:inline-flex items-center gap-1 sm:gap-1.5 overflow-x-auto no-scrollbar rounded-xl border border-border bg-surface-muted p-1 sm:p-1.5"
       >
         {items.map((project, idx) => {
           const isActive = idx === activeIndex;
@@ -70,9 +81,15 @@ export function WorkTabs({ projects }: { projects: Project[] }) {
               type="button"
               role="tab"
               aria-selected={isActive}
-              onClick={() => setActiveIndex(idx)}
+              onClick={(e) => {
+                setActiveIndex(idx);
+                e.currentTarget.scrollIntoView({
+                  block: "nearest",
+                  inline: "nearest",
+                });
+              }}
               className={cn(
-                "relative inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2.5 text-sm font-medium transition-colors cursor-pointer sm:whitespace-nowrap",
+                "relative flex-1 sm:flex-none inline-flex items-center justify-center gap-2 rounded-lg px-2 sm:px-3.5 py-2 sm:py-2.5 text-xs sm:text-sm font-medium transition-colors cursor-pointer whitespace-nowrap",
                 isActive
                   ? "text-text-primary"
                   : "text-text-muted hover:text-text-primary"
@@ -86,8 +103,11 @@ export function WorkTabs({ projects }: { projects: Project[] }) {
                 />
               )}
               <span className="relative z-10 inline-flex items-center gap-2">
-                <TabIcon slug={project.slug} />
-                <span>{project.clientName}</span>
+                <span className="hidden sm:inline-flex">
+                  <TabIcon slug={project.slug} />
+                </span>
+                <span className="sm:hidden">{getMobileTabLabel(project)}</span>
+                <span className="hidden sm:inline">{project.clientName}</span>
               </span>
             </button>
           );

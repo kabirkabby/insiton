@@ -277,7 +277,7 @@ export function Navbar({
                         Not sure where to start?
                       </div>
                       <p className="text-small">
-                        Talk directly with a founding partner for 25 minutes—no sales pitch, just practical scope advice.
+                        Talk directly with a founding partner for 25 minutes with no sales pitch, just practical scope advice.
                       </p>
                     </div>
                     <LinkButton href="/contact" variant="primary" size="sm" className="mt-4 w-fit">
@@ -369,7 +369,7 @@ export function Navbar({
                             About
                           </div>
                           <div className="text-caption">
-                            100+ products designed, engineered, and launched over 5 years.
+                            75+ products designed, engineered, and launched over 5 years.
                           </div>
                         </div>
                         <ArrowRight className="h-4 w-4 text-text-muted opacity-0 group-hover:opacity-100 transition-opacity" />

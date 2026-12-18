@@ -53,7 +53,7 @@ export const siteSettingsType = defineType({
       ],
     }),
     defineField({ name: "contactEmail", title: "Contact Email", type: "string", initialValue: "hello@insiton.com" }),
-    defineField({ name: "contactPhone", title: "Contact Phone", type: "string", initialValue: "+91 11 4089 2400" }),
+    defineField({ name: "contactPhone", title: "Contact Phone", type: "string", initialValue: "+91 99151 66650" }),
     defineField({
       name: "contactAddress",
       title: "Contact Address",

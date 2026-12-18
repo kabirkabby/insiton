@@ -29,13 +29,13 @@ const FILES = [
 export function ValueBento() {
   return (
     <div className="grid gap-5 md:grid-cols-2">
-      {/* Card 1: 100+ projects shipped */}
+      {/* Card 1: 75+ projects shipped */}
       <FadeInSection delay={0.02}>
         <div className="h-full rounded-2xl border border-border bg-surface p-7 flex flex-col justify-between gap-8">
           <div className="rounded-xl border border-border bg-surface-muted/70 p-6 flex items-end justify-between">
             <div>
               <div className="text-stat text-text-primary">
-                <StatCounter value="100+" />
+                <StatCounter value="75+" />
               </div>
               <div className="text-small mt-1.5">
                 products &amp; systems shipped over 5 years
@@ -48,9 +48,9 @@ export function ValueBento() {
           </div>
 
           <div>
-            <h3 className="text-h3 mb-1.5">Proven across 100+ launches</h3>
+            <h3 className="text-h3 mb-1.5">Proven across 75+ launches</h3>
             <p className="text-body">
-              From national media platforms and government initiatives to fast-moving consumer apps and healthcare startups—we know what survives production.
+              From national media platforms and government initiatives to fast-moving consumer apps and healthcare startups, we know what survives production.
             </p>
           </div>
         </div>
@@ -87,7 +87,7 @@ export function ValueBento() {
           <div>
             <h3 className="text-h3 mb-1.5">Full-stack product engineering</h3>
             <p className="text-body">
-              We build complex backends, web and mobile apps, and automations end to end—so your product ships cleanly without hiring separate agencies.
+              We build complex backends, web and mobile apps, and automations end to end, so your product ships cleanly without hiring separate agencies.
             </p>
           </div>
         </div>

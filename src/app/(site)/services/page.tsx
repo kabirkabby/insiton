@@ -28,7 +28,7 @@ export default async function ServicesPage() {
     {
       num: "02",
       title: "Research",
-      desc: "Week-one discovery with 8–12 moderated customer calls and an analytics audit so we fix real bottlenecks first.",
+      desc: "Week-one discovery with 8 to 12 moderated customer calls and an analytics audit so we fix real bottlenecks first.",
     },
     {
       num: "03",

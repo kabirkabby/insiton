@@ -1,6 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import type { Metadata } from "next";
 import { getSiteSettings, getTeamMembers } from "@/sanity/lib/data";
 import { BlurTextReveal } from "@/components/motion/BlurTextReveal";
@@ -26,7 +24,7 @@ export default async function AboutPage() {
     {
       title: "Users first",
       theme: "terracotta" as const,
-      body: "Every engagement starts with 8–12 conversations with your real users. Opinions stay secondary to observed friction.",
+      body: "Every engagement starts with 8 to 12 conversations with your real users. Opinions stay secondary to observed friction.",
     },
     {
       title: "Progress every week",
@@ -51,7 +49,7 @@ export default async function AboutPage() {
             immediate
           />
           <p className="text-lead">
-            Founded in 2021 and based in New Delhi, Insiton brings strategy, product design, full-stack engineering, private AI, data analytics, legal compliance, and launch production together in one senior team—with 100+ projects shipped worldwide.
+            Founded in 2021 and based in New Delhi, Insiton brings strategy, product design, full-stack engineering, private AI, data analytics, legal compliance, and launch production together in one senior team, with 75+ projects shipped worldwide.
           </p>
         </div>
 
@@ -128,39 +126,9 @@ export default async function AboutPage() {
       {/* Hanging Team Cards */}
       <section
         id="team"
-        className="mx-auto max-w-[1200px] px-5 sm:px-8 py-20 md:py-24"
+        className="mx-auto max-w-[1200px] px-5 sm:px-8 pt-20 md:pt-24 pb-8"
       >
         <HangingTeamCards team={team} />
-      </section>
-
-      {/* Visit Our Studio */}
-      <section className="mx-auto max-w-[1200px] px-5 sm:px-8 pb-8">
-        <div className="rounded-3xl border border-border bg-surface p-6 sm:p-10 grid gap-8 lg:grid-cols-[1.1fr_0.9fr] items-center">
-          <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-border bg-surface-muted">
-            <Image
-              src="/images/studio-office.jpg"
-              alt="Insiton studio in New Delhi"
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div className="space-y-4">
-            <h2 className="text-h3-serif">Our studio</h2>
-            <p className="text-body">
-              Based in New Delhi and collaborating daily with product, engineering, and leadership teams across India, the UAE, Europe, and North America.
-            </p>
-            <div className="text-label pt-1">{settings.contactAddress}</div>
-            <div className="pt-2">
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-1.5 text-label text-text-primary hover:text-accent transition-colors"
-              >
-                <span>Start a conversation</span>
-                <ArrowUpRight className="h-4 w-4" />
-              </Link>
-            </div>
-          </div>
-        </div>
       </section>
 
       <ClosingCta />

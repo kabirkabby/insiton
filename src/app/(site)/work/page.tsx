@@ -13,7 +13,7 @@ import { ClosingCta } from "@/components/layout/ClosingCta";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "100+ projects shipped over 5 years. Explore product design, engineering, launch case studies, and B2B websites.",
+    "75+ projects shipped over 5 years. Explore product design, engineering, launch case studies, and B2B websites.",
 };
 
 export default async function WorkPage() {
@@ -29,12 +29,12 @@ export default async function WorkPage() {
         <div className="mx-auto max-w-2xl text-center space-y-4">
           <BlurTextReveal
             as="h1"
-            text="100+ projects shipped over 5 years"
+            text="75+ projects shipped over 5 years"
             className="text-h1"
             immediate
           />
           <p className="text-lead">
-            Selected web apps, mobile tools, design systems, and brand ecosystems built alongside founding product and engineering teams.
+            Selected web apps, mobile tools, design systems, and brand ecosystems built alongside ambitious businesses worldwide.
           </p>
         </div>
 
@@ -78,7 +78,7 @@ export default async function WorkPage() {
           <div className="max-w-2xl space-y-3">
             <h2 className="text-h2">Websites we&rsquo;ve built</h2>
             <p className="text-lead">
-              Conversion-focused B2B, advisory, and commerce websites built for teams across the US, India, New Zealand, and worldwide.
+              Conversion-focused B2B, advisory, and commerce websites built for businesses across the US, India, New Zealand, and worldwide.
             </p>
           </div>
 

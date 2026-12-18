@@ -124,6 +124,15 @@
   color-scheme: light;
 }
 
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 @theme inline {
   --color-bg: var(--color-bg);
   --color-surface-muted: var(--color-surface-muted);

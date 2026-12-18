@@ -37,7 +37,7 @@ export default async function JournalPage() {
             immediate
           />
           <p className="text-lead">
-            Field notes on SaaS product design, customer discovery, and working cleanly alongside engineering teams.
+            Field notes on product design, customer discovery, and shipping software with growing businesses.
           </p>
         </div>
 

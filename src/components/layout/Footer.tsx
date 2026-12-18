@@ -37,12 +37,12 @@ function SocialIcon({ platform }: { platform: string }) {
 export function Footer({ settings }: { settings: SiteSettings }) {
   return (
     <footer className="border-t border-border bg-bg">
-      <div className="mx-auto max-w-[1200px] px-5 sm:px-8 pt-14 pb-10">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.6fr_0.8fr_0.8fr_0.8fr_1.1fr]">
+      <div className="mx-auto max-w-[1200px] px-5 sm:px-8 pt-12 sm:pt-14 pb-10">
+        <div className="grid gap-10 lg:grid-cols-[1.5fr_2.3fr_1.15fr] lg:gap-10">
           {/* Brand Column */}
           <div className="space-y-4">
             <BrandMark />
-            <p className="text-small max-w-[260px]">
+            <p className="text-small max-w-[280px]">
               Full-stack product design, engineering and launch team. New Delhi · working worldwide.
             </p>
             <div className="flex items-center gap-2 pt-1">
@@ -61,76 +61,74 @@ export function Footer({ settings }: { settings: SiteSettings }) {
             </div>
           </div>
 
-          {/* Studio */}
-          <div>
-            <h3 className="text-caption font-medium text-text-muted mb-3.5">
-              Studio
-            </h3>
-            <ul className="space-y-2.5 text-sm">
-              <li>
-                <Link href="/work" className="text-text-primary hover:text-accent transition-colors">
-                  Work
-                </Link>
-              </li>
-              <li>
-                <Link href="/services" className="text-text-primary hover:text-accent transition-colors">
-                  Services
-                </Link>
-              </li>
-              <li>
-                <Link href="/about" className="text-text-primary hover:text-accent transition-colors">
-                  About
-                </Link>
-              </li>
-            </ul>
-          </div>
+          {/* 3-Column Navigation Group (keeps mobile compact on a single row) */}
+          <div className="grid grid-cols-3 gap-5 sm:gap-8">
+            {/* Studio */}
+            <div>
+              <h3 className="text-caption font-medium text-text-muted mb-3">
+                Studio
+              </h3>
+              <ul className="space-y-2.5 text-sm">
+                <li>
+                  <Link href="/work" className="text-text-primary hover:text-accent transition-colors">
+                    Work
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services" className="text-text-primary hover:text-accent transition-colors">
+                    Services
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/about" className="text-text-primary hover:text-accent transition-colors">
+                    About
+                  </Link>
+                </li>
+              </ul>
+            </div>
 
-          {/* Company */}
-          <div>
-            <h3 className="text-caption font-medium text-text-muted mb-3.5">
-              Company
-            </h3>
-            <ul className="space-y-2.5 text-sm">
-              <li>
-                <Link href="/journal" className="text-text-primary hover:text-accent transition-colors">
-                  Journal
-                </Link>
-              </li>
-              <li>
-                <Link href="/contact" className="text-text-primary hover:text-accent transition-colors">
-                  Contact
-                </Link>
-              </li>
-              <li>
-                <Link href="/studio" className="text-text-muted hover:text-accent transition-colors">
-                  CMS Studio
-                </Link>
-              </li>
-            </ul>
-          </div>
+            {/* Company */}
+            <div>
+              <h3 className="text-caption font-medium text-text-muted mb-3">
+                Company
+              </h3>
+              <ul className="space-y-2.5 text-sm">
+                <li>
+                  <Link href="/journal" className="text-text-primary hover:text-accent transition-colors">
+                    Journal
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact" className="text-text-primary hover:text-accent transition-colors">
+                    Contact
+                  </Link>
+                </li>
+              </ul>
+            </div>
 
-          {/* Legal */}
-          <div>
-            <h3 className="text-caption font-medium text-text-muted mb-3.5">
-              Legal
-            </h3>
-            <ul className="space-y-2.5 text-sm">
-              <li>
-                <Link href="/privacy" className="text-text-primary hover:text-accent transition-colors">
-                  Privacy
-                </Link>
-              </li>
-              <li>
-                <Link href="/terms" className="text-text-primary hover:text-accent transition-colors">
-                  Terms
-                </Link>
-              </li>
-            </ul>
+            {/* Legal */}
+            <div>
+              <h3 className="text-caption font-medium text-text-muted mb-3">
+                Legal
+              </h3>
+              <ul className="space-y-2.5 text-sm">
+                <li>
+                  <Link href="/privacy" className="text-text-primary hover:text-accent transition-colors">
+                    Privacy
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/terms" className="text-text-primary hover:text-accent transition-colors">
+                    Terms
+                  </Link>
+                </li>
+              </ul>
+            </div>
           </div>
 
           {/* Contact */}
-          <div>
-            <h3 className="text-caption font-medium text-text-muted mb-3.5">
+          <div className="border-t border-border pt-7 lg:border-t-0 lg:pt-0">
+            <h3 className="text-caption font-medium text-text-muted mb-3">
               Contact
             </h3>
             <ul className="space-y-2.5 text-sm">
@@ -158,7 +156,7 @@ export function Footer({ settings }: { settings: SiteSettings }) {
         </div>
 
         {/* Bottom Copyright Bar */}
-        <div className="mt-12 pt-6 border-t border-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-caption">
+        <div className="mt-10 pt-6 border-t border-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-caption">
           <span>© 2026 Insiton Studio. All rights reserved.</span>
           <span className="text-text-muted">New Delhi · Worldwide</span>
         </div>

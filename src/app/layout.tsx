@@ -20,18 +20,18 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Insiton — Senior product design for SaaS teams",
-    template: "%s — Insiton",
+    default: "Insiton | Product design, engineering and launch for businesses",
+    template: "%s | Insiton",
   },
   description:
-    "An 11-person studio. We design web apps, mobile apps and design systems for software companies, with a tested prototype every week.",
+    "Product design, full-stack engineering, private AI systems, data analytics, DPDP compliance, and launch production for ambitious businesses.",
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
   ),
   openGraph: {
-    title: "Insiton — Senior product design for SaaS teams",
+    title: "Insiton | Product design, engineering and launch for businesses",
     description:
-      "Product, design systems, and brand from one senior studio team. Weekly tested prototypes for ambitious SaaS companies.",
+      "Product design, full-stack engineering, and launch assets from one senior team with 75+ projects shipped across 5 years.",
     siteName: "Insiton",
     type: "website",
   },
